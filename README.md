@@ -2,4 +2,5 @@
 
 A plugin to improve the experience of connecting to wifi in KOReader
 
-It is WIP and isn't usable as of now
+> [!IMPORTANT]
+> This project is now abandoned, go check out ZenOS if you want a better Wi-Fi and Bluetooth experience.
